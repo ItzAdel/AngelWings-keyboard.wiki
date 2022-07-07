@@ -1,4 +1,4 @@
-## WARNING!
+# WARNING!
 
 If you are a Linux user like me and get the error:
 ```
@@ -32,4 +32,4 @@ qmk compile -kb angelwings -km via
 ```
 4) If your firmware compiled - then let's have fun!
 
-## Tutorial coming soon.
+# Tutorial coming soon.
