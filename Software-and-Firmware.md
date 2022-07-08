@@ -32,4 +32,41 @@ qmk compile -kb angelwings -km via
 ```
 4) If your firmware compiled - then let's have fun!
 
+# Materials for build
+
+Component                         |Quantity  |Price
+----------------------------------|----------|--------------------------------------
+[TRRS Cable 3.5mm](https://aliexpress.ru/item/4000104350398.html)| x1       | from $0.63
+[Bumpons for legs (height 3mm)](https://aliexpress.ru/item/32912066603.html)| x1 | $2.96
+[Arduino ProMicro](https://aliexpress.ru/item/32849563958.html)| x2       | $5.12 (microUSB) / $6.07 (USB Type C)
+[TRRS Socket](https://aliexpress.ru/item/32368285821.html)| x2       | from $1.50 (20 pcs)
+PCB                               | x2       | JLCPCB - from $10 / check on other sites
+Bottom and top plate              | x2       | JLCPCB - from $20 ($10 top plate + $10 bottom plate) / check on other sites.
+[Standoff M2 (8mm for MX / 4mm for Choc)](https://aliexpress.ru/item/32597776358.html)| x7       | $1.04 / $1.24 (50 pcs)
+[Screw M2 6mm](https://aliexpress.ru/item/32970872802.html)| x14      | $1.70
+Switch                            | x46      | You can buy very cheep switches or unsolder the switches from the donor keyboard.
+Keycaps                           | x46      | You can buy very cheep keycaps or use from old keyboard.
+[Diode 1N4148](https://aliexpress.ru/item/32822249056.html) or [1N4148 in SOD-123](https://aliexpress.ru/item/32849879904.html) | x46      | from $0.71 (100 pcs).
+
+## Optional
+
+Component                         |Quantity  |Price
+----------------------------------|----------|--------------------------------------
+[DIP switch](https://aliexpress.ru/item/1005002490728099.html)                        | x2       | $1.28
+[RGB Light (SK6812mini)](https://aliexpress.ru/item/32623583544.html)            | x46      | $4.69 (50 pcs)
+
+# VIP
+
+- [ ] Cases
+  - [ ] Chock case (for 3d print)
+  - [ ] MX case (for 3d print)
+  - [X] Bottom and top plates
+- [X] Firmware
+  - [X] VIA port and starting programm on linux
+  - [X] QMK firmware
+  - [ ] ZMK firmeare  
+- [ ] Tutorial
+  - [X] Materials
+  - [ ] Guide
+
 # Tutorial coming soon.
