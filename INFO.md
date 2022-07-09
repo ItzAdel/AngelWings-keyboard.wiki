@@ -6,7 +6,7 @@ The display compositor is frequently crashing. Goodbye.
 ```
 I strongly recommend to start VIA via console/terminal with the command:
 ```
-sudo via --no-sandbox
+$ sudo via --no-sandbox
 ```
 Read more: https://github.com/the-via/releases/issues/179
 
