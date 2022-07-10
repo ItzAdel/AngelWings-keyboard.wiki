@@ -64,7 +64,7 @@ Component                         |Quantity  |Price
 - [X] Firmware
   - [X] VIA port and starting programm on linux
   - [X] QMK firmware
-  - [ ] ZMK firmeare  
+  - [ ] ZMK firmware  
 - [ ] Tutorial
   - [X] Materials
   - [ ] Guide
