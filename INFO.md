@@ -118,7 +118,7 @@ Component                         |Quantity  |Price
   - [X] MX case (for 3d print)
   - [X] Bottom and top plates
   - [ ] IMK-like case
-- [X] Firmware
+- [ ] Firmware
   - [X] VIA port and starting programm on linux
   - [X] QMK firmware
   - [ ] ZMK firmware  
