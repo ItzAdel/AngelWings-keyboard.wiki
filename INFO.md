@@ -1,5 +1,7 @@
 # WARNING!
 
+## First solution
+
 If you are a Linux user like me and get the error:
 ```
 The display compositor is frequently crashing. Goodbye.
@@ -9,6 +11,12 @@ I strongly recommend to start VIA via console/terminal with the command:
 $ sudo via --no-sandbox
 ```
 Read more: https://github.com/the-via/releases/issues/179
+
+## Second solution
+
+Use online version [VIA](https://usevia.app/#/)
+
+[![video](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/thumb/via.png)](https://youtu.be/KcosSeNAZnk)
 
 # How to compile firmware?
 
@@ -55,12 +63,57 @@ Component                         |Quantity  |Price
 [DIP switch](https://aliexpress.ru/item/1005002490728099.html)                        | x2       | $1.28
 [RGB Light (SK6812mini)](https://aliexpress.ru/item/32623583544.html)            | x46      | $4.69 (50 pcs)
 
+## PCB
+
+### Angel Wings v.2.2 (Recomended)
+
+* [pcb.zip](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/gerbers/pcb.zip?raw=true)
+
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/photos/pcb.png)
+
+## Plates
+
+### Top plate
+
+* [top plate.zip](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/gerbers/top%20plate.zip?raw=true)
+
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/photos/topplate.png)
+
+### Bottom plate
+
+* [bottom plate.zip](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/gerbers/bottom%20plate.zip?raw=true)
+
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/photos/bottomplate.png)
+
+### DXF plates
+
+* [DXF Plates](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/cases/Plates/plates.dxf?raw=true)
+
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/cases/Pic/plates.png)
+
+## Cases
+
+### MX
+
+* [MX Case](https://www.thingiverse.com/thing:5429171)
+
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/cases/Pic/case3.png)
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/cases/Pic/case4.png)
+
+### Choc
+
+* [Choc Case](https://www.thingiverse.com/thing:5429170)
+
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/cases/Pic/case1.png)
+![](https://github.com/ItzAdel/AngelWings-keyboard/blob/main/cases/Pic/case2.png)   
+
 # VIP
 
 - [ ] Cases
-  - [ ] Chock case (for 3d print)
-  - [ ] MX case (for 3d print)
+  - [X] Chock case (for 3d print)
+  - [X] MX case (for 3d print)
   - [X] Bottom and top plates
+  - [ ] IMK-like case
 - [X] Firmware
   - [X] VIA port and starting programm on linux
   - [X] QMK firmware
@@ -68,5 +121,6 @@ Component                         |Quantity  |Price
 - [ ] Tutorial
   - [X] Materials
   - [ ] Guide
+- [ ] Non-split keyboard
 
 # Tutorial coming soon.
