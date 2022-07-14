@@ -109,6 +109,10 @@ Component                         |Quantity  |Price
 
 # VIP
 
+- [ ] PCB
+  - [X] Classic universal
+  - [ ] Kailh/gateron hot swap
+  - [ ] Lite (without RGB LEDs and etc.) & solder/hot swap
 - [ ] Cases
   - [X] Chock case (for 3d print)
   - [X] MX case (for 3d print)
