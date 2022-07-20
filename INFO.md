@@ -20,6 +20,8 @@ Use online version [VIA](https://usevia.app/#/)
 
 # How to compile firmware?
 
+## Windows
+
 1) First you need to download QMK MSYS and enter the command in it:
 ```
 qmk setup
@@ -32,13 +34,35 @@ and unpack all firmware files into the folder "angelwings".
 
 3) The last step is compilation. Enter into QMK MSYS command:
 ```
-qmk compile -kb angelwings -km default
+qmk compile -kb angelwings/rev1 -km default
 ```
 or if you want VIA port:
 ```
-qmk compile -kb angelwings -km via
+qmk compile -kb angelwings/rev1 -km via
 ```
-4) If your firmware compiled - then let's have fun!
+4) If your firmware compiled - then let's have fun! You can flash keyboard via QMK toolbox!
+
+## Linux
+
+1) First you need to download qmk via Terminal/Console, for this you need to enter the command in Terminal/Console:
+```
+qmk setup
+```
+2) After we installed QMK you need to create a folder called "angelwings" in the path:
+```
+"home/"your username"/qmk_firmware/keyboards/"
+```
+and unpack all files from folder "firmware" into the folder "angelwings".
+
+3) The last step is compilation. Enter into Terminal/Konsole command:
+```
+qmk flash -kb angelwings/rev1 -km default
+```
+or if you want VIA port:
+```
+qmk flash -kb angelwings/rev1 -km via
+```
+4) Using the commands in step 3, you compile and flash the firmware into the keyboard at the same time. If you've flashed a keyboard - let's have fun!
 
 # Materials for build
 
